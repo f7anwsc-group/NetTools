@@ -690,7 +690,7 @@ async fn main() {
         tls: TlsConnector::from(Arc::new(cfg)),
     });
 
-    let addr = SocketAddr::from(([0, 0, 0, 0], port));
+    let addr = SocketAddr::from(([127, 0, 0, 1], port));
     let listener = TcpListener::bind(addr).await.expect("bind");
     println!("NetTools (Rust): http://localhost:{}", port);
     println!("API-прокси: /proxy?url=... (check-host.net, speedtest-ru.ru)");

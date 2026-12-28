@@ -27,7 +27,7 @@ expect_contains() { if printf '%s' "$2" | grep -q -- "$3"; then ok "$1"; else ba
 
 echo "== статика и ассеты"
 expect_eq "GET /health" "$(curl -s -m 3 "$BASE/health")" '{"ok":true}'
-for f in / /index.html /styles.css /app.js /diag.js /sound.js /cap.js /capui.js /net.js /sw.js /manifest.webmanifest /icons/icon.svg /icons/icon-192.png; do
+for f in / /index.html /styles.css /app.js /diag.js /sound.js /cap.js /capui.js /net.js /integrations.js /sw.js /manifest.webmanifest /icons/icon.svg /icons/icon-192.png; do
   code="$(curl -s -m 3 -o /dev/null -w '%{http_code}' "$BASE$f")"
   expect_eq "GET $f" "$code" "200"
 done

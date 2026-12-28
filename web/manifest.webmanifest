@@ -1,7 +1,7 @@
 {
   "name": "ANWSC(A) — скорость и доступность",
   "short_name": "ANWSC(A)",
-  "description": "Тест скорости speedtest-ru.ru и проверка доступности хостов check-host.net с узлов по всему миру",
+  "description": "Тест скорости, диагностика сети, проверка VirusTotal и ИИ-помощник",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

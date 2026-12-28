@@ -14,6 +14,7 @@ const FILES: &[&str] = &[
     "cap.js",
     "capui.js",
     "net.js",
+    "integrations.js",
     "sw.js",
     "manifest.webmanifest",
     "icons/icon.svg",
